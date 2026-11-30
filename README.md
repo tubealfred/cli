@@ -103,6 +103,8 @@ tubealfred resolve "https://www.youtube.com/watch?v=dQw4w9WgXcQ"
 tubealfred billing-usage
 ```
 
+`tubealfred billing-usage` returns the full billing response. For periodic credit checks, see the [REST billing summary](https://tubealfred.com/docs/guides/api-concepts#check-credit-balance-and-usage).
+
 ## Search filters
 
 `tubealfred search` accepts optional filters:
